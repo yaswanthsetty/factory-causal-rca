@@ -1,0 +1,15 @@
+# Conda/mamba equivalent of requirements.txt (PROJECT_CONTEXT.md 20 lists both files).
+# The authoritative, actually-installed environment for this project is the uv-managed
+# .venv created from requirements.txt on Python 3.12.10 — see ENVIRONMENT.md.
+#
+# NOTE: this is deliberately NOT the causRCA benchmark's environment.yml, which pins
+# python=3.10 plus the benchmark-only toolchain. See ENVIRONMENT.md for why the two are
+# kept separate.
+name: factory-causal-rca
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.10
+  - pip
+  - pip:
+      - -r requirements.txt

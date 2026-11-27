@@ -1,0 +1,47 @@
+# ---- Raw data: never commit, never modify ----
+# The raw dataset zip and its extracted copy are immutable inputs.
+dataset_causRCA.zip
+data/raw/
+references/
+
+# ---- Processed data & generated outputs ----
+data/processed/
+data/metadata/
+results/**
+!results/.gitkeep
+# Stage 4 exploration evidence is a versioned deliverable (small, text-only).
+!results/stage4/
+!results/stage4/**
+# Stage 5 baseline-reproduction evidence is likewise a versioned deliverable.
+!results/stage5/
+!results/stage5/**
+# Stage 6 experimental-design evidence (design only; no experiment output) is versioned too.
+!results/stage6/
+!results/stage6/**
+
+# ---- Python environments ----
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- Python caches ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# ---- Tool-managed ----
+.freebuff/
+.cloud-attachments/
+
+# ---- Local handoff archives ----
+/factory-casual-rca.zip
+/output/causrca-review-bundle*.zip
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

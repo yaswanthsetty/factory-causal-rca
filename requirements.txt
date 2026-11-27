@@ -1,0 +1,27 @@
+# Project runtime requirements — Stage 4 (data exploration) and the shared scientific stack.
+#
+# Version-selection policy (see ENVIRONMENT.md for the full record):
+#   * The interpreter available in this workspace is Python 3.12.10.
+#   * The causRCA benchmark DECLARES Python 3.10 (environment.yml: python=3.10;
+#     pyproject.toml: requires-python = ">=3.10"). Its own toolchain was therefore
+#     only ever validated on 3.10 by its authors.
+#   * We therefore do NOT share an environment with the benchmark toolchain. This file
+#     pins only the scientific stack this project needs, on Python 3.12, choosing the
+#     newest PATCH release within the benchmark-consistent release LINE rather than the
+#     newest major/minor available.
+#   * Explicitly avoided: pandas 3.x (benchmark declares pandas>=2.3.1, a 2.x line) and
+#     numpy 2.4/2.5 (post-dates the benchmark's declared stack).
+#   * The benchmark's benchmark-only toolchain (gcastle, pgmpy, tigramite, causal-learn,
+#     pygobnilp, category_encoders, feature_engine, scikit-network, torch, dill, tqdm) is
+#     NOT installed here; it is a Stage 5+ concern and must run in a Python 3.10
+#     environment matching the benchmark's environment.yml. See ENVIRONMENT.md.
+#
+# Pins are exact so that the reproduction record is unambiguous.
+
+numpy==2.3.5         # 2.3 line (>=3.11); pandas 2.3.x-era compatible
+pandas==2.3.3        # newest 2.3 patch; benchmark declares pandas>=2.3.1
+scipy==1.16.3        # late-2025 line matching the numpy 2.3 / pandas 2.3 era
+scikit-learn==1.7.2  # newest 1.7 patch (>=3.10)
+networkx==3.6.1      # graph inspection (>=3.11)
+matplotlib==3.10.9   # benchmark declares matplotlib>=3.5.1
+PyYAML==6.0.3        # YAML config files (PROJECT_CONTEXT.md 18)

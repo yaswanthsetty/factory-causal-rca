@@ -1,0 +1,98 @@
+# Stage 6 seed policy — blocker B-1 (design §18.1, §18.2; H-8)
+#
+# Status: DEFINED AND VERIFIED against the implementation, 2026-10-10.
+# Scope:   every stochastic draw this project makes for Stage 6. It does NOT set the released
+#          benchmark's own randomness (that is fixed inside the released code at 42).
+# Rule:    the corruption code must never touch the global RNG (design §7.6) and every condition
+#          must be reproducible in isolation from its tuple.
+#
+# Verified by `src/stage6/selfcheck.py` gate G18 (golden vectors + cross-process stability).
+
+seed_policy_version: "stage6-seed-policy-1"
+recorded_at_utc: "2026-10-10"
+updated_at_utc: "2026-10-14"
+update_note: "the derivation rule is unchanged; the *recording* format was pinned after the audit found the
+  condition table's seed column to be a lossy float64 image (defect C-1). See `serialisation` under
+  `materialisation` and the obligation below. Verified by gates G18 (policy) and G24 (serialisation).
+  Later on the same day the G24 check itself was repaired: it now tests the cell **literal before any
+  numeric conversion** (an exact decimal-string cell for a seed above 2**53 was misclassified as rounded,
+  review finding F-1), and synthetic controls exercise it (gate G24d)."
+authority: "results/stage6/STAGE6_EXPERIMENTAL_DESIGN.md §18.1; result of blocker B-1"
+
+# ------------------------------------------------------------------ purpose -> seed mapping (§18.1)
+
+purposes:
+  benchmark_internal_randomness:
+    seed: 42
+    fixed_by: "the released code (`seed_everything(42)`, `StratifiedKFold(random_state=42)`)"
+    set_by_this_project: false
+    note: "never overridden, never re-seeded by Stage 6 code"
+
+  frame_selection:
+    seed: None
+    reason: "design §13.1 step 4 is a deterministic rule; no RNG enters the eligible frame"
+
+  corruption_realisation:
+    rule: "np.random.default_rng(seed_from_tuple(run_id, node, severity, placement, k))"
+    k_range: "0 <= k < S (the seed index, not the event count `k` of §11.7)"
+    derived_from: ["run_id", "node", "severity", "placement", "k"]
+    global_rng_used: false
+
+  repetitions:
+    S: 10
+    status: "practical starting value, no power analysis (H-8)"
+    revisable_only_by: "the §18.2 rule, once, after the pilot, on non-degenerate conditions only"
+
+# ------------------------------------------------------------- materialisation (must match the code)
+
+materialisation:
+  implementation: "src/stage6/interventions.py::seed_from_tuple"
+  rule: "blake2b(digest_size=8) over the UTF-8 encoding of the tuple's parts joined by NUL (\\x00)"
+  output: "unsigned 64-bit big-endian integer, accepted directly by np.random.default_rng"
+  why_not_builtin_hash: "the built-in `hash()` is salted per process (PYTHONHASHSEED), so it cannot be
+    used for a policy that must be reproducible across processes and machines"
+  placement_draw: "onset drawn uniformly from the positions that fit (`rng.choice(onsets)`)"
+  placement_draw_implementation: "src/stage6/interventions.py::windowed_onset(seed, n_in_interval, k) —
+    the single implementation used by both the constructor and the §18.2 re-derivation gate"
+  serialisation: "the exact base-10 decimal string of the unsigned 64-bit seed
+    (src/stage6/interventions.py::serialize_seed; SEED_SERIALISATION = 'decimal-string')"
+  serialisation_reason: "a uint64 written as a *number* is coerced to float64 (53-bit mantissa) and is
+    silently rounded above 2**53. The stage 6a run-4 condition table predates this rule: 2,734 of its
+    2,740 seeded cells are the correctly-rounded float64 image of the policy seed and the other 6 are
+    exact by representability (values below 2**53 or with trailing zero bits); none is a wrong value, and
+    every exact seed remains recoverable from the tuple columns (gate G23). No run from 2026-10-14 on may
+    repeat that loss (gate G24 enforces exactness for any condition table whose log is generated on or
+    after that date)."
+  expected_seed_not_applicable:
+    - "TOTAL conditions (`placement = n/a`)"
+    - "recency-targeted WINDOWED conditions (deterministic, 1 per condition)"
+
+# --------------------------------------------------------------------- golden vectors (gate G18)
+
+golden_vectors:
+  - tuple: ["exp_coolant/exp_22/run_1", "HP_Pump_Ok", "WINDOWED", "seeded-random", 0]
+    seed: 14430416726281318154
+  - tuple: ["exp_coolant/exp_22/run_1", "HP_Pump_Ok", "WINDOWED", "seeded-random", 9]
+    seed: 9642677022827530392
+  - tuple: ["exp_hydraulics/exp_14/run_1", "Hyd_Pressure", "WINDOWED", "seeded-random", 0]
+    seed: 17873639843767269268
+  - tuple: ["exp_coolant/exp_28/run_5", "Prog_Name_LineNo", "WINDOWED", "seeded-random", 3]
+    seed: 4512722763195329291
+
+# ---------------------------------------------------------------------------------- obligations
+
+obligations:
+  - "every seeded condition records its tuple and its derived seed in the run log / condition record"
+  - "a seed written into a CSV is serialised through `interventions.serialize_seed`, so the condition
+     table alone reconstructs the draw exactly (defect C-1, 2026-10-14; enforced by gate G24, whose
+     check tests the literal first so an exact post-2026-10-14 table cannot fail it and a rounded cell
+     cannot pass it; exercised on scratch copies by gate G24d)"
+  - "no condition's outcome may depend on the order in which conditions are generated"
+  - "S is revised at most once, only by §18.2, only on non-degenerate conditions, and the measurement
+     and new value are recorded before the main run starts"
+  - "a seed may never be chosen, dropped or re-drawn to change a result"
+
+forbidden:
+  - "np.random.seed(...) or any use of the global RNG in corruption or harness code"
+  - "re-using one seed for different tuples"
+  - "revising S per node, or dropping conditions because of their spread"

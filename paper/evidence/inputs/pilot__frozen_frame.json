@@ -1,0 +1,970 @@
+{
+  "runs": [
+    {
+      "run_id": "exp_coolant/exp_22/run_1",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_22/run_1/faultDataset_coolant_exp22_run_1.csv",
+      "diagnosis_at": 180.476,
+      "cause_start_at": 106.927,
+      "manipulated_vars": [
+        "HP_Pump_Ok",
+        "LT_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_22/run_2",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_22/run_2/faultDataset_coolant_exp22_run_2.csv",
+      "diagnosis_at": 193.786,
+      "cause_start_at": 103.303,
+      "manipulated_vars": [
+        "HP_Pump_Ok",
+        "LT_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_22/run_3",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_22/run_3/faultDataset_coolant_exp22_run_3.csv",
+      "diagnosis_at": 208.803,
+      "cause_start_at": 111.547,
+      "manipulated_vars": [
+        "HP_Pump_Ok",
+        "LT_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_22/run_4",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_22/run_4/faultDataset_coolant_exp22_run_4.csv",
+      "diagnosis_at": 187.846,
+      "cause_start_at": 107.855,
+      "manipulated_vars": [
+        "HP_Pump_Ok",
+        "LT_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_22/run_5",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_22/run_5/faultDataset_coolant_exp22_run_5.csv",
+      "diagnosis_at": 195.651,
+      "cause_start_at": 102.626,
+      "manipulated_vars": [
+        "HP_Pump_Ok",
+        "LT_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_22/run_6",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_22/run_6/faultDataset_coolant_exp22_run_6.csv",
+      "diagnosis_at": 231.662,
+      "cause_start_at": 141.599,
+      "manipulated_vars": [
+        "HP_Pump_Ok",
+        "LT_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_1",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_1/faultDataset_coolant_exp27_run_1.csv",
+      "diagnosis_at": 204.019,
+      "cause_start_at": 135.836,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_2",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_2/faultDataset_coolant_exp27_run_2.csv",
+      "diagnosis_at": 150.583,
+      "cause_start_at": 102.249,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_3",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_3/faultDataset_coolant_exp27_run_3.csv",
+      "diagnosis_at": 201.743,
+      "cause_start_at": 139.001,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_4",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_4/faultDataset_coolant_exp27_run_4.csv",
+      "diagnosis_at": 141.122,
+      "cause_start_at": 100.906,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_5",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_5/faultDataset_coolant_exp27_run_5.csv",
+      "diagnosis_at": 203.365,
+      "cause_start_at": 138.281,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_6",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_6/faultDataset_coolant_exp27_run_6.csv",
+      "diagnosis_at": 159.449,
+      "cause_start_at": 102.249,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_27/run_7",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_27/run_7/faultDataset_coolant_exp27_run_7.csv",
+      "diagnosis_at": 202.346,
+      "cause_start_at": 140.301,
+      "manipulated_vars": [
+        "CLT_Level_lt_Min",
+        "HP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_28/run_1",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_28/run_1/faultDataset_coolant_exp28_run_1.csv",
+      "diagnosis_at": 154.56,
+      "cause_start_at": 66.366,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "F_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_28/run_2",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_28/run_2/faultDataset_coolant_exp28_run_2.csv",
+      "diagnosis_at": 145.337,
+      "cause_start_at": 68.006,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "F_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_28/run_3",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_28/run_3/faultDataset_coolant_exp28_run_3.csv",
+      "diagnosis_at": 182.923,
+      "cause_start_at": 66.285,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "F_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_28/run_4",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_28/run_4/faultDataset_coolant_exp28_run_4.csv",
+      "diagnosis_at": 166.998,
+      "cause_start_at": 65.412,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "F_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_28/run_5",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_28/run_5/faultDataset_coolant_exp28_run_5.csv",
+      "diagnosis_at": 175.007,
+      "cause_start_at": 74.804,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "F_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_28/run_6",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_28/run_6/faultDataset_coolant_exp28_run_6.csv",
+      "diagnosis_at": 143.914,
+      "cause_start_at": 67.603,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "F_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_35/run_1",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_35/run_1/faultDataset_coolant_exp35_run_1.csv",
+      "diagnosis_at": 182.273,
+      "cause_start_at": 102.559,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_35/run_2",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_35/run_2/faultDataset_coolant_exp35_run_2.csv",
+      "diagnosis_at": 216.499,
+      "cause_start_at": 143.785,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_35/run_3",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_35/run_3/faultDataset_coolant_exp35_run_3.csv",
+      "diagnosis_at": 182.076,
+      "cause_start_at": 102.183,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_35/run_4",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_35/run_4/faultDataset_coolant_exp35_run_4.csv",
+      "diagnosis_at": 243.678,
+      "cause_start_at": 139.128,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_35/run_5",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_35/run_5/faultDataset_coolant_exp35_run_5.csv",
+      "diagnosis_at": 182.869,
+      "cause_start_at": 104.719,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_coolant/exp_35/run_6",
+      "csv": "data/raw/dig_twin/exp_coolant/exp_35/run_6/faultDataset_coolant_exp35_run_6.csv",
+      "diagnosis_at": 199.572,
+      "cause_start_at": 107.102,
+      "manipulated_vars": [
+        "CLF_Filter_Ok",
+        "LP_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_10/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_10/run_1/faultDataset_hydraulics_exp10_run_1.csv",
+      "diagnosis_at": 144.601,
+      "cause_start_at": 70.355,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_10/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_10/run_2/faultDataset_hydraulics_exp10_run_2.csv",
+      "diagnosis_at": 122.544,
+      "cause_start_at": 69.577,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_10/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_10/run_3/faultDataset_hydraulics_exp10_run_3.csv",
+      "diagnosis_at": 142.976,
+      "cause_start_at": 67.838,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_10/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_10/run_4/faultDataset_hydraulics_exp10_run_4.csv",
+      "diagnosis_at": 116.015,
+      "cause_start_at": 67.452,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_10/run_5",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_10/run_5/faultDataset_hydraulics_exp10_run_5.csv",
+      "diagnosis_at": 128.192,
+      "cause_start_at": 65.123,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_12/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_12/run_1/faultDataset_hydraulics_exp12_run_1.csv",
+      "diagnosis_at": 134.953,
+      "cause_start_at": 82.417,
+      "manipulated_vars": [
+        "Hyd_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_12/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_12/run_2/faultDataset_hydraulics_exp12_run_2.csv",
+      "diagnosis_at": 121.406,
+      "cause_start_at": 68.791,
+      "manipulated_vars": [
+        "Hyd_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_12/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_12/run_3/faultDataset_hydraulics_exp12_run_3.csv",
+      "diagnosis_at": 123.158,
+      "cause_start_at": 68.567,
+      "manipulated_vars": [
+        "Hyd_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_12/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_12/run_4/faultDataset_hydraulics_exp12_run_4.csv",
+      "diagnosis_at": 141.538,
+      "cause_start_at": 75.957,
+      "manipulated_vars": [
+        "Hyd_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_12/run_5",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_12/run_5/faultDataset_hydraulics_exp12_run_5.csv",
+      "diagnosis_at": 122.974,
+      "cause_start_at": 68.448,
+      "manipulated_vars": [
+        "Hyd_Level_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_13/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_13/run_1/faultDataset_hydraulics_exp13_run_1.csv",
+      "diagnosis_at": 121.787,
+      "cause_start_at": 68.183,
+      "manipulated_vars": [
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_13/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_13/run_2/faultDataset_hydraulics_exp13_run_2.csv",
+      "diagnosis_at": 120.945,
+      "cause_start_at": 76.149,
+      "manipulated_vars": [
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_13/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_13/run_3/faultDataset_hydraulics_exp13_run_3.csv",
+      "diagnosis_at": 131.309,
+      "cause_start_at": 76.922,
+      "manipulated_vars": [
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_13/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_13/run_4/faultDataset_hydraulics_exp13_run_4.csv",
+      "diagnosis_at": 136.714,
+      "cause_start_at": 67.568,
+      "manipulated_vars": [
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_14/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_14/run_1/faultDataset_hydraulics_exp14_run_1.csv",
+      "diagnosis_at": 136.465,
+      "cause_start_at": 68.308,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_14/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_14/run_2/faultDataset_hydraulics_exp14_run_2.csv",
+      "diagnosis_at": 167.458,
+      "cause_start_at": 78.825,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_14/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_14/run_3/faultDataset_hydraulics_exp14_run_3.csv",
+      "diagnosis_at": 145.062,
+      "cause_start_at": 70.034,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_14/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_14/run_4/faultDataset_hydraulics_exp14_run_4.csv",
+      "diagnosis_at": 148.03,
+      "cause_start_at": 75.836,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_15/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_15/run_1/faultDataset_hydraulics_exp15_run_1.csv",
+      "diagnosis_at": 210.53,
+      "cause_start_at": 109.971,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_15/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_15/run_2/faultDataset_hydraulics_exp15_run_2.csv",
+      "diagnosis_at": 190.953,
+      "cause_start_at": 111.841,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_15/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_15/run_3/faultDataset_hydraulics_exp15_run_3.csv",
+      "diagnosis_at": 194.756,
+      "cause_start_at": 105.296,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_15/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_15/run_4/faultDataset_hydraulics_exp15_run_4.csv",
+      "diagnosis_at": 215.009,
+      "cause_start_at": 142.539,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_15/run_5",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_15/run_5/faultDataset_hydraulics_exp15_run_5.csv",
+      "diagnosis_at": 201.846,
+      "cause_start_at": 107.388,
+      "manipulated_vars": [
+        "Hyd_Temp_lt_70",
+        "Hyd_Temp_lt_80",
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_18/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_18/run_1/faultDataset_hydraulics_exp18_run_1.csv",
+      "diagnosis_at": 121.77,
+      "cause_start_at": 77.412,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_18/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_18/run_2/faultDataset_hydraulics_exp18_run_2.csv",
+      "diagnosis_at": 167.683,
+      "cause_start_at": 117.056,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_18/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_18/run_3/faultDataset_hydraulics_exp18_run_3.csv",
+      "diagnosis_at": 131.602,
+      "cause_start_at": 78.758,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_18/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_18/run_4/faultDataset_hydraulics_exp18_run_4.csv",
+      "diagnosis_at": 184.712,
+      "cause_start_at": 115.862,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_18/run_5",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_18/run_5/faultDataset_hydraulics_exp18_run_5.csv",
+      "diagnosis_at": 156.347,
+      "cause_start_at": 82.21,
+      "manipulated_vars": [
+        "Hyd_Level_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_20/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_20/run_1/faultDataset_hydraulics_exp20_run_1.csv",
+      "diagnosis_at": 132.834,
+      "cause_start_at": 80.624,
+      "manipulated_vars": [
+        "Hyd_Filter_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_20/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_20/run_2/faultDataset_hydraulics_exp20_run_2.csv",
+      "diagnosis_at": 155.183,
+      "cause_start_at": 107.242,
+      "manipulated_vars": [
+        "Hyd_Filter_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_20/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_20/run_3/faultDataset_hydraulics_exp20_run_3.csv",
+      "diagnosis_at": 198.714,
+      "cause_start_at": 144.015,
+      "manipulated_vars": [
+        "Hyd_Filter_Ok",
+        "Hyd_Pump_Ok"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_8/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_8/run_1/faultDataset_hydraulics_exp8_run_1.csv",
+      "diagnosis_at": 203.802,
+      "cause_start_at": 126.684,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_8/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_8/run_2/faultDataset_hydraulics_exp8_run_2.csv",
+      "diagnosis_at": 145.766,
+      "cause_start_at": 80.738,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_8/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_8/run_3/faultDataset_hydraulics_exp8_run_3.csv",
+      "diagnosis_at": 187.627,
+      "cause_start_at": 108.014,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_8/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_8/run_4/faultDataset_hydraulics_exp8_run_4.csv",
+      "diagnosis_at": 218.043,
+      "cause_start_at": 145.305,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_8/run_5",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_8/run_5/faultDataset_hydraulics_exp8_run_5.csv",
+      "diagnosis_at": 192.974,
+      "cause_start_at": 109.442,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_9/run_1",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_9/run_1/faultDataset_hydraulics_exp9_run_1.csv",
+      "diagnosis_at": 161.844,
+      "cause_start_at": 128.022,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_9/run_2",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_9/run_2/faultDataset_hydraulics_exp9_run_2.csv",
+      "diagnosis_at": 183.339,
+      "cause_start_at": 142.821,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_9/run_3",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_9/run_3/faultDataset_hydraulics_exp9_run_3.csv",
+      "diagnosis_at": 170.323,
+      "cause_start_at": 106.89,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_9/run_4",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_9/run_4/faultDataset_hydraulics_exp9_run_4.csv",
+      "diagnosis_at": 172.771,
+      "cause_start_at": 113.797,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_hydraulics/exp_9/run_5",
+      "csv": "data/raw/dig_twin/exp_hydraulics/exp_9/run_5/faultDataset_hydraulics_exp9_run_5.csv",
+      "diagnosis_at": 167.275,
+      "cause_start_at": 108.309,
+      "manipulated_vars": [
+        "Hyd_Pressure"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_1/run_1",
+      "csv": "data/raw/dig_twin/exp_probe/exp_1/run_1/faultDataset_probe_exp1_run_1.csv",
+      "diagnosis_at": 150.448,
+      "cause_start_at": 98.795,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_1/run_2",
+      "csv": "data/raw/dig_twin/exp_probe/exp_1/run_2/faultDataset_probe_exp1_run_2.csv",
+      "diagnosis_at": 176.993,
+      "cause_start_at": 124.193,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_1/run_3",
+      "csv": "data/raw/dig_twin/exp_probe/exp_1/run_3/faultDataset_probe_exp1_run_3.csv",
+      "diagnosis_at": 127.009,
+      "cause_start_at": 86.559,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_1/run_4",
+      "csv": "data/raw/dig_twin/exp_probe/exp_1/run_4/faultDataset_probe_exp1_run_4.csv",
+      "diagnosis_at": 102.071,
+      "cause_start_at": 49.421,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_1/run_5",
+      "csv": "data/raw/dig_twin/exp_probe/exp_1/run_5/faultDataset_probe_exp1_run_5.csv",
+      "diagnosis_at": 148.243,
+      "cause_start_at": 83.85,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_1/run_6",
+      "csv": "data/raw/dig_twin/exp_probe/exp_1/run_6/faultDataset_probe_exp1_run_6.csv",
+      "diagnosis_at": 169.894,
+      "cause_start_at": 125.522,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_1",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_1/faultDataset_probe_exp2_run_1.csv",
+      "diagnosis_at": 155.186,
+      "cause_start_at": 109.088,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_2",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_2/faultDataset_probe_exp2_run_2.csv",
+      "diagnosis_at": 158.719,
+      "cause_start_at": 117.049,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_3",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_3/faultDataset_probe_exp2_run_3.csv",
+      "diagnosis_at": 143.55,
+      "cause_start_at": 102.451,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_4",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_4/faultDataset_probe_exp2_run_4.csv",
+      "diagnosis_at": 131.349,
+      "cause_start_at": 87.847,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_5",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_5/faultDataset_probe_exp2_run_5.csv",
+      "diagnosis_at": 183.654,
+      "cause_start_at": 141.31,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_6",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_6/faultDataset_probe_exp2_run_6.csv",
+      "diagnosis_at": 156.196,
+      "cause_start_at": 104.019,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_7",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_7/faultDataset_probe_exp2_run_7.csv",
+      "diagnosis_at": 101.523,
+      "cause_start_at": 81.527,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_2_3/run_8",
+      "csv": "data/raw/dig_twin/exp_probe/exp_2_3/run_8/faultDataset_probe_exp2_run_8.csv",
+      "diagnosis_at": 160.587,
+      "cause_start_at": 101.731,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_4/run_1",
+      "csv": "data/raw/dig_twin/exp_probe/exp_4/run_1/faultDataset_probe_exp4_run_1.csv",
+      "diagnosis_at": 146.115,
+      "cause_start_at": 105.687,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_4/run_2",
+      "csv": "data/raw/dig_twin/exp_probe/exp_4/run_2/faultDataset_probe_exp4_run_2.csv",
+      "diagnosis_at": 151.894,
+      "cause_start_at": 112.194,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_4/run_3",
+      "csv": "data/raw/dig_twin/exp_probe/exp_4/run_3/faultDataset_probe_exp4_run_3.csv",
+      "diagnosis_at": 160.69,
+      "cause_start_at": 106.111,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_4/run_4",
+      "csv": "data/raw/dig_twin/exp_probe/exp_4/run_4/faultDataset_probe_exp4_run_4.csv",
+      "diagnosis_at": 193.916,
+      "cause_start_at": 140.485,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_4/run_5",
+      "csv": "data/raw/dig_twin/exp_probe/exp_4/run_5/faultDataset_probe_exp4_run_5.csv",
+      "diagnosis_at": 160.171,
+      "cause_start_at": 105.765,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_4/run_6",
+      "csv": "data/raw/dig_twin/exp_probe/exp_4/run_6/faultDataset_probe_exp4_run_6.csv",
+      "diagnosis_at": 152.202,
+      "cause_start_at": 108.265,
+      "manipulated_vars": [
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_5/run_1",
+      "csv": "data/raw/dig_twin/exp_probe/exp_5/run_1/faultDataset_probe_exp5_run_1.csv",
+      "diagnosis_at": 163.862,
+      "cause_start_at": 125.264,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_5/run_2",
+      "csv": "data/raw/dig_twin/exp_probe/exp_5/run_2/faultDataset_probe_exp5_run_2.csv",
+      "diagnosis_at": 122.695,
+      "cause_start_at": 81.846,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_5/run_3",
+      "csv": "data/raw/dig_twin/exp_probe/exp_5/run_3/faultDataset_probe_exp5_run_3.csv",
+      "diagnosis_at": 123.978,
+      "cause_start_at": 85.813,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_5/run_4",
+      "csv": "data/raw/dig_twin/exp_probe/exp_5/run_4/faultDataset_probe_exp5_run_4.csv",
+      "diagnosis_at": 124.087,
+      "cause_start_at": 86.661,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_5/run_5",
+      "csv": "data/raw/dig_twin/exp_probe/exp_5/run_5/faultDataset_probe_exp5_run_5.csv",
+      "diagnosis_at": 142.805,
+      "cause_start_at": 87.786,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_5/run_6",
+      "csv": "data/raw/dig_twin/exp_probe/exp_5/run_6/faultDataset_probe_exp5_run_6.csv",
+      "diagnosis_at": 128.565,
+      "cause_start_at": 79.656,
+      "manipulated_vars": [
+        "MPA_InitPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_6/run_1",
+      "csv": "data/raw/dig_twin/exp_probe/exp_6/run_1/faultDataset_probe_exp6_run_1.csv",
+      "diagnosis_at": 123.99,
+      "cause_start_at": 79.603,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_6/run_2",
+      "csv": "data/raw/dig_twin/exp_probe/exp_6/run_2/faultDataset_probe_exp6_run_2.csv",
+      "diagnosis_at": 127.009,
+      "cause_start_at": 86.559,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_6/run_3",
+      "csv": "data/raw/dig_twin/exp_probe/exp_6/run_3/faultDataset_probe_exp6_run_3.csv",
+      "diagnosis_at": 127.589,
+      "cause_start_at": 81.377,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_7/run_1",
+      "csv": "data/raw/dig_twin/exp_probe/exp_7/run_1/faultDataset_probe_exp7_run_1.csv",
+      "diagnosis_at": 155.186,
+      "cause_start_at": 109.088,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_7/run_2",
+      "csv": "data/raw/dig_twin/exp_probe/exp_7/run_2/faultDataset_probe_exp7_run_2.csv",
+      "diagnosis_at": 125.125,
+      "cause_start_at": 84.451,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_7/run_3",
+      "csv": "data/raw/dig_twin/exp_probe/exp_7/run_3/faultDataset_probe_exp7_run_3.csv",
+      "diagnosis_at": 96.633,
+      "cause_start_at": 54.254,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_7/run_4",
+      "csv": "data/raw/dig_twin/exp_probe/exp_7/run_4/faultDataset_probe_exp7_run_4.csv",
+      "diagnosis_at": 156.643,
+      "cause_start_at": 108.773,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    },
+    {
+      "run_id": "exp_probe/exp_7/run_5",
+      "csv": "data/raw/dig_twin/exp_probe/exp_7/run_5/faultDataset_probe_exp7_run_5.csv",
+      "diagnosis_at": 131.332,
+      "cause_start_at": 85.096,
+      "manipulated_vars": [
+        "MPA_InitPos",
+        "MPA_WorkPos"
+      ]
+    }
+  ]
+}
