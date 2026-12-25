@@ -2,6 +2,14 @@
 
 This project audits how observation removal changes root-cause rankings on causRCA. It compares paired clean and corrupted inputs using the released CausTR ranker, then checks whether the results depend on the truth labels or the choice of ranker.
 
+## Replay a diagnosis
+
+Open [the fault diagnosis replay](demo/index.html) in a browser from a downloaded checkout. The offline demo includes four selected recordings, editable signal and loss selections, event timelines and archived CausTR rankings. Download the whole demo folder so the two JavaScript files are beside the HTML. For the full primary population, see the [warning feasibility analysis](paper/WARNING_FEASIBILITY.md).
+
+Start with hydraulics scenario 12, run 1 and complete removal of `Hyd_Level_Ok`. Compare this with coolant scenario 28, run 4 and complete removal of `ExU_isOff`. The fourth rank is displayed so changes below the scoring cutoff are visible. The demo shows archived outcomes and does not predict warning risk.
+
+To rebuild the displayed examples from the research archive and extracted causRCA data, run `python demo/build_cases.py --archive path/to/research_archive --raw data/raw`.
+
 ## Results
 
 On 193 fixed run–target pairs, CausTR's pooled clean-minus-corrupted AP@3 difference was **+0.0657** for manipulated-variable cause targets and **−0.0929** for other targets. Complete removal drove about 68% of the cause-target mean. Under the broader diagnosis annotations the non-cause mean was **−0.0004** over 11 pairs. TimeRank, run on the same pairs with the primary labels, had zero AP@3 change in all 708 non-cause conditions. These are descriptive benchmark results.

@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fault diagnosis replay · causRCA</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#162c31;font:16px/1.55 system-ui,sans-serif}main{max-width:1020px;margin:auto;padding:40px 24px}header{border-top:6px solid #195e60;padding:20px 0}h1{font:clamp(34px,6vw,54px)/1.05 Georgia,serif;margin:8px 0}h2{font-size:21px;margin:0 0 12px}p{margin:8px 0}form,.columns{display:grid;gap:18px}form{grid-template-columns:2fr 1fr 1fr;margin:16px 0}label{font-size:14px;font-weight:650}select{display:block;width:100%;font:inherit;color:inherit;background:white;border:1px solid #9badaa;border-radius:4px;padding:10px;margin-top:5px}section,article{padding:20px 24px;background:#fff;border:1px solid #d1d9d5;border-radius:5px}.columns{grid-template-columns:1fr 1fr;margin:16px 0}ol{padding-left:2em;margin:.5em 0}li{padding:4px 0}strong{color:#155d55}small,footer{color:#445b5d}svg{width:100%;height:62px;background:#f3f6f4;margin:10px 0 0}#verdict{font-weight:650}summary{cursor:pointer}code{overflow-wrap:anywhere}footer{margin-top:20px;font-size:13px}a{color:#15605c}@media(max-width:650px){main{padding:20px 14px}form,.columns{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main><header><small>causRCA / CausTR</small><h1>Fault diagnosis replay</h1>
+<p>Explore how one missing signal changes the ranked causes of a recorded CNC lathe fault.</p></header>
+<form><label>Recording<select id="run"></select></label><label>Signal<select id="signal"></select></label><label>Observation loss<select id="loss"></select></label></form>
+<section><h2>Signal updates before diagnosis</h2><p id="timing"></p><svg id="timeline" viewBox="0 0 800 62" role="img" aria-label="Recorded and removed signal updates over time"></svg>
+<small>Time increases from left to right. Upper ticks show retained updates. Lower crosses show removed updates.</small></section>
+<div class="columns"><article><h2>Original ranking</h2><ol id="original"></ol><p id="before"></p></article><article><h2>After observation loss</h2><ol id="changed"></ol><p id="after"></p></article></div>
+<section aria-live="polite"><h2>Known causes in the top three</h2><p id="verdict"></p><p id="truth"></p><details><summary>Experiment record</summary><code id="record"></code></details></section>
+<footer>Selected archived experiments. Signal update times derived from the <a href="https://doi.org/10.5281/zenodo.15876410">causRCA dataset</a> by Mehling, Pieper and Lüke, licensed under <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</footer>
+</main><script src="cases.js"></script><script src="replay.js"></script></body></html>
