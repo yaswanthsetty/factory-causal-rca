@@ -33,6 +33,11 @@ function render() {
     showRanking("changed", c.altered, c.truth);
     element("before").textContent = "AP@3  " + c.cleanScore.toFixed(3);
     element("after").textContent = "AP@3  " + c.score.toFixed(3);
+    element("warning").textContent = c.missing.length
+        ? "Warning: no update received from " + c.missing.join(", ") + "."
+        : "All monitored signals reported at least once.";
+    element("inventory").textContent = "Monitoring " + c.expectedCount +
+        " signals that reported by diagnosis in every reference recording from the other scenarios.";
     const dropped = c.truth.filter(name => c.clean.slice(0, 3).includes(name) && !c.altered.slice(0, 3).includes(name));
     element("verdict").textContent = dropped.length ? "Dropped out: " + dropped.join(", ") : "No originally top-three cause dropped out.";
     element("truth").textContent = "Scenario labels: " + c.truth.join(", ");

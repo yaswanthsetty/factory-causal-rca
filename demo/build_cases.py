@@ -5,6 +5,8 @@ import csv
 import json
 from pathlib import Path
 
+from availability import missing_channels, reference_channels, scenario
+
 RUNS = {
     "exp_hydraulics/exp_12/run_1",
     "exp_coolant/exp_28/run_5",
@@ -20,6 +22,7 @@ def main(archive, raw):
         primary = {(r["run_id"], r["node"]) for r in csv.DictReader(source)}
     frame = json.loads((config / "pilot__frozen_frame.json").read_text())
     runs = {r["run_id"]: r for r in frame["runs"]}
+    observations, expected = reference_channels(runs, raw)
     with (config / "main__stage6b_conditions.csv").open() as source:
         counts = {(r["run_id"], r["target"], r["class"]): int(r["removed_count"])
                   for r in csv.DictReader(source) if r["run_id"] in RUNS and r["class"] in LOSSES}
@@ -42,7 +45,12 @@ def main(archive, raw):
                 removed = set(eligible[-((len(eligible) + 1) // 2):])
             if len(removed) != counts[run, target, label]:
                 raise ValueError(f"Removal count differs for {r['job_id']}")
+            observed = set(observations[run])
+            if not any(t <= end and i not in removed for i, t in enumerate(events)):
+                observed.discard(target)
+            inventory = expected[scenario(run)]
             cases.append(dict(run=run, target=target, loss=LOSSES[label], truth=info["manipulated_vars"],
+                              missing=missing_channels(inventory, observed), expectedCount=len(inventory),
                               clean=r["clean_prediction"][:4], altered=r["prediction"][:4],
                               cleanScore=r["clean_ap3"], score=r["ap3"], diagnosis=end,
                               events=[[t, i in removed] for i, t in enumerate(events) if t <= end],

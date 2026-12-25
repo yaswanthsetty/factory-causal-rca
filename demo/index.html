@@ -12,6 +12,7 @@
 <form><label>Recording<select id="run"></select></label><label>Signal<select id="signal"></select></label><label>Observation loss<select id="loss"></select></label></form>
 <section><h2>Signal updates before diagnosis</h2><p id="timing"></p><svg id="timeline" viewBox="0 0 800 62" role="img" aria-label="Recorded and removed signal updates over time"></svg>
 <small>Time increases from left to right. Upper ticks show retained updates. Lower crosses show removed updates.</small></section>
+<section aria-live="polite"><h2>Signal availability at diagnosis</h2><p id="warning"></p><small id="inventory"></small></section>
 <div class="columns"><article><h2>Original ranking</h2><ol id="original"></ol><p id="before"></p></article><article><h2>After observation loss</h2><ol id="changed"></ol><p id="after"></p></article></div>
 <section aria-live="polite"><h2>Known causes in the top three</h2><p id="verdict"></p><p id="truth"></p><details><summary>Experiment record</summary><code id="record"></code></details></section>
 <footer>Selected archived experiments. Signal update times derived from the <a href="https://doi.org/10.5281/zenodo.15876410">causRCA dataset</a> by Mehling, Pieper and Lüke, licensed under <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>.</footer>
