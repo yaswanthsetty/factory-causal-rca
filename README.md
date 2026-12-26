@@ -6,7 +6,7 @@ This project audits how observation removal changes root-cause rankings on causR
 
 Open [the fault diagnosis replay](demo/index.html) in a browser from a downloaded checkout. The offline demo includes four selected recordings, editable signal and loss selections, event timelines and archived CausTR rankings. Download the whole demo folder so the two JavaScript files are beside the HTML. For the full primary population, see the [warning feasibility analysis](paper/WARNING_FEASIBILITY.md).
 
-Start with hydraulics scenario 12, run 1 and complete removal of `Hyd_Level_Ok`. Compare this with coolant scenario 28, run 4 and complete removal of `ExU_isOff`. The fourth rank is displayed so changes below the scoring cutoff are visible. The demo shows archived outcomes and does not predict warning risk.
+Start with hydraulics scenario 12, run 1 and complete removal of `Hyd_Level_Ok`. Compare this with coolant scenario 28, run 4 and complete removal of `ExU_isOff`. The availability panel lists expected channels with zero updates by diagnosis. Compare it with the known-cause panel to see whether the top three actually changed. The fourth rank is displayed so changes below the scoring cutoff are visible.
 
 To rebuild the displayed examples from the research archive and extracted causRCA data, run `python demo/build_cases.py --archive path/to/research_archive --raw data/raw`.
 
